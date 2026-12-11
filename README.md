@@ -26,6 +26,8 @@
 * [Google App Engine](https://cloud.google.com/appengine/): Google App Engine lets developers build scalable web and 
   mobile backends in any language on Google's infrastructure.
   
+* [Helm7](https://www.helm7.com): Runs one app's whole stack: builds from git, Postgres 18, sign-in, file storage and custom domains.
+
 * [Heroku](https://www.heroku.com): Heroku is a cloud platform based on a managed container system, with integrated 
   data services and a powerful ecosystem, for deploying and running modern apps.
 
